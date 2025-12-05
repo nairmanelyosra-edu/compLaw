@@ -1,0 +1,37 @@
+<section id="consultSection" style="padding:50px 20px; background:#f9f9f9;">
+    <h2 style="text-align:center; margin-bottom:30px;">طلب استشارة</h2>
+    <form id="consultForm" style="max-width:600px; margin:auto; display:flex; flex-direction:column; gap:15px;">
+        <input type="text" name="fullname" placeholder="الاسم الكامل" required style="padding:10px; border:1px solid #ccc; border-radius:5px;">
+        <input type="email" name="email" placeholder="البريد الإلكتروني" required style="padding:10px; border:1px solid #ccc; border-radius:5px;">
+        <input type="tel" name="phone" placeholder="رقم الهاتف" required style="padding:10px; border:1px solid #ccc; border-radius:5px;">
+        <select name="problemType" required style="padding:10px; border:1px solid #ccc; border-radius:5px;">
+            <option value="">اختر نوع المشكلة</option>
+            <option value="ضريبية">مشكلة ضريبية</option>
+            <option value="قانونية">مشكلة قانونية</option>
+            <option value="محاسبية">مشكلة محاسبية</option>
+            <option value="مختلطة">مشكلة مختلطة (مالية و قانونية)</option>
+        </select>
+        <textarea name="description" rows="4" placeholder="وصف المشكلة" required style="padding:10px; border:1px solid #ccc; border-radius:5px;"></textarea>
+        <button type="submit" style="padding:10px; background:#007bff; color:#fff; border:none; border-radius:5px; cursor:pointer;">إرسال الطلب</button>
+    </form>
+</section>
+
+<script>
+// معالجة إرسال النموذج
+document.getElementById('consultForm').addEventListener('submit', function(e){
+    e.preventDefault();
+
+    const formData = {
+        fullname: this.fullname.value,
+        email: this.email.value,
+        phone: this.phone.value,
+        problemType: this.problemType.value,
+        description: this.description.value
+    };
+
+    console.log("بيانات طلب الاستشارة:", formData);
+
+    alert('تم إرسال طلب الاستشارة! سنتواصل معك قريباً.');
+    this.reset();
+});
+</script>

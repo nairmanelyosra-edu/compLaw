@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <title>لوحة التحكم - CompLaw</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<nav>
+  <div class="logo container"><img src="assets/logo.svg" alt="logo" /> CompLaw</div>
+  <ul class="container">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="dashboard.html">لوحة التحكم</a></li>
+    <li><a href="#" id="btn-logout" class="btn secondary">تسجيل الخروج</a></li>
+  </ul>
+</nav>
+
+<div class="container dashboard">
+  <div class="topbar">
+    <div>
+      <h2 id="dash-username">—</h2>
+      <div class="muted" id="dash-role">—</div>
+    </div>
+    <div>
+      <button class="btn" onclick="location.href='services.html'">عرض الخدمات</button>
+    </div>
+  </div>
+
+  <section>
+    <h2>قوائم المنصة</h2>
+
+    <div style="margin-bottom:18px">
+      <h3>المحاسبون</h3>
+      <table id="tbl-acc" class="table">
+        <thead><tr><th>الاسم</th><th>الايميل</th><th>الهاتف</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div style="margin-bottom:18px">
+      <h3>المحامون</h3>
+      <table id="tbl-law" class="table">
+        <thead><tr><th>الاسم</th><th>الايميل</th><th>التخصص</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div>
+      <h3>الخدمات</h3>
+      <table id="tbl-serv" class="table">
+        <thead><tr><th>الخدمة</th><th>الوصف</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+  </section>
+</div>
+
+<footer>© 2025 CompLaw</footer>
+</body>
+</html>

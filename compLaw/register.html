@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <title>إنشاء حساب - CompLaw</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+<nav>
+  <div class="logo container"><img src="assets/logo.svg" alt="logo" /> CompLaw</div>
+  <ul class="container">
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="login.html">تسجيل دخول</a></li>
+  </ul>
+</nav>
+
+<div class="auth-page">
+  <div class="auth-card">
+    <div class="auth-left"></div>
+    <div class="auth-right">
+      <h2>إنشاء حساب جديد</h2>
+      <p class="muted">إنشئي حسابًا لتوصيل عملائك بالمحاسبين والمحامين.</p>
+
+      <form id="register-form">
+        <div class="input">
+          <label for="reg-name">الاسم الكامل</label>
+          <input id="reg-name" type="text" required placeholder="مثلاً: أسماء بن عبدالرحمن">
+        </div>
+
+        <div class="input">
+          <label for="reg-email">البريد الإلكتروني</label>
+          <input id="reg-email" type="email" required placeholder="you@example.com">
+        </div>
+
+        <div class="input">
+          <label for="reg-password">كلمة المرور</label>
+          <input id="reg-password" type="password" required placeholder="********">
+        </div>
+
+        <div class="input">
+          <label for="reg-role">دورك</label>
+          <select id="reg-role">
+            <option value="client">عميل</option>
+            <option value="accountant">محاسب</option>
+            <option value="lawyer">محامي</option>
+          </select>
+        </div>
+
+        <div class="row" style="margin-top:6px">
+          <button class="btn" type="submit">إنشاء الحساب</button>
+          <button class="btn secondary" type="button" onclick="location.href='login.html'">لدي حساب</button>
+        </div>
+        <div id="register-msg" class="muted" style="margin-top:8px"></div>
+      </form>
+
+    </div>
+  </div>
+</div>
+
+<footer>
+  © 2025 CompLaw
+</footer>
+</body>
+</html>
